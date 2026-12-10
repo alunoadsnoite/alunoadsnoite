@@ -8,65 +8,97 @@ Formado em Análise e Desenvolvimento de Sistemas pela UNIBRA e em Odontologia p
 
 Crio aplicativos Android para pessoas com transtorno do espectro autista (TEA), comunicação aumentativa e alternativa (CAA), organização pessoal e estudos para concursos públicos. Abaixo estão os projetos, com links diretos para o código-fonte e a documentação.
 
-## Aplicativos para a comunidade autista
+## Catálogo de projetos
 
-| Projeto | Para que serve | Tecnologia |
-|---|---|---|
-| [TEA Autonomia](https://github.com/alunoadsnoite/tea-mvp) | Rotinas, comunicação de apoio e estratégias de regulação no seu ritmo. | React Native · Expo · TypeScript |
-| [TEA Kids](https://github.com/alunoadsnoite/tea-mvp-childs) | Rotinas visuais e comunicação de ajuda para crianças e adolescentes. | React Native · Expo · TypeScript |
-| [TEA Fala](https://github.com/alunoadsnoite/tea-fala) | Comunicação aumentativa e alternativa em um quadro simples e offline. | Flutter · Dart · Android |
-| [TEA Histórias](https://github.com/alunoadsnoite/tea-historias) | Histórias sociais ilustradas para antecipar situações do dia a dia. | React Native · Expo · SQLite |
-| [TEA Sensorial](https://github.com/alunoadsnoite/tea-sensorial) | Reconheça padrões sensoriais e comunique suas necessidades. | React Native · Expo · SQLite |
-| [TEA Descomplica](https://github.com/alunoadsnoite/teadescomplica-public) | Prepare situações, planeje alternativas e registre o que ajuda. | Kotlin · Jetpack Compose · Room |
-| [HiperFoco](https://github.com/alunoadsnoite/HiperFoco) | Transforme seus interesses em universos de conhecimento. | Kotlin · Jetpack Compose · Room |
+Índice de 50 repositórios, organizado por finalidade, conforme o catálogo “Lista dos meus Projetos”. Atualizado em 10/11/2026. A estes 50 somam-se, em Aplicativos e serviços, INSSAprova e INSSAprovaWeb.
 
-## Estudos para concursos públicos
+Os links apontam para os repositórios originais. 🔒 Privado indica acesso restrito. A organização por tema não indica que o projeto esteja concluído ou em manutenção ativa. Consulte o README de cada projeto para conhecer o estágio de desenvolvimento, as plataformas e a distribuição.
 
-| Projeto | Para que serve | Tecnologia |
-|---|---|---|
-| [INSSAprova — app de estudos offline para o INSS](https://github.com/alunoadsnoite/INSSAprova) | Aplicativo Android para estudar para o concurso do INSS, responder questões e consultar gabaritos com explicações. | Kotlin · Jetpack Compose · Room |
-| [RevisaCiclo — organização de estudos e revisões](https://github.com/alunoadsnoite/RevisaCiclo) | Organize seus estudos e saiba o que revisar a cada dia. | Android |
+### Autonomia e acessibilidade (3)
+
+- [tea-mvp](https://github.com/alunoadsnoite/tea-mvp) — TEA Autonomia — aplicativo para adultos autistas.
+- [tea-mvp-childs](https://github.com/alunoadsnoite/tea-mvp-childs) — TEA Kids — aplicativo para crianças e adolescentes autistas.
+- [teadescomplica](https://github.com/alunoadsnoite/teadescomplica) — TEA Descomplica — preparação para situações cotidianas. 🔒 Privado
+
+### Aplicativos e serviços (11)
+
+- [FocusFeed](https://github.com/alunoadsnoite/FocusFeed) — Pomodoro offline com bloqueio de apps e recompensas.
+- [HiperFoco](https://github.com/alunoadsnoite/HiperFoco) — Organização de interesses especiais em universos e subtemas.
+- [onde-guardei](https://github.com/alunoadsnoite/onde-guardei) — Cadastro e localização de objetos guardados em casa.
+- [RevisaCiclo](https://github.com/alunoadsnoite/RevisaCiclo) — Revisão espaçada e organização de estudos.
+- [OdontoLivreVal](https://github.com/alunoadsnoite/OdontoLivreVal) — Aplicativo odontológico offline, em desenvolvimento.
+- [biblia-livre-ipm](https://github.com/alunoadsnoite/biblia-livre-ipm) — Bíblia Livre IPM — edição independente.
+- [bibliaappipm](https://github.com/alunoadsnoite/bibliaappipm) — Bíblia IPM — edição para a igreja.
+- [nutriconcurso](https://github.com/alunoadsnoite/nutriconcurso) — App de estudos para concursos de Nutrição.
+- [nutriconcurso-bot](https://github.com/alunoadsnoite/nutriconcurso-bot) — API consumida pelo app NutriConcurso.
+- [INSSAprova](https://github.com/alunoadsnoite/INSSAprova) — Aplicativo Android para estudar para o concurso do INSS, responder questões e consultar gabaritos com explicações; 21.071 questões; APK 3.3.0-beta.4.
+- [INSSAprovaWeb](https://github.com/alunoadsnoite/INSSAprovaWeb) — Site do INSSAprova.
 
 O INSSAprova é um projeto independente, sem vínculo com o INSS ou com o Governo Federal. Consulte a [documentação do INSSAprova](https://github.com/alunoadsnoite/INSSAprova#readme) para compilação e distribuição.
 
-## Organização e saúde
+O OdontoLivreVal está em desenvolvimento e validação com dados fictícios; não está declarado pronto para uso clínico.
 
-| Projeto | Para que serve |
-|---|---|
-| [FocusFeed](https://github.com/alunoadsnoite/FocusFeed) | Organize períodos de foco e pausas com recompensa de tempo. |
-| [Onde Guardei?](https://github.com/alunoadsnoite/onde-guardei) | Lembre onde guardou cada objeto, com fotos e busca por local. |
-| [OdontoLivreVal](https://github.com/alunoadsnoite/OdontoLivreVal) | Organização odontológica offline, em desenvolvimento e validação. |
+### Jogos (7)
 
-O OdontoLivreVal está em desenvolvimento e validação com dados fictícios; não está declarado pronto para uso clínico. Consulte o README de cada projeto para conhecer o estágio de desenvolvimento, as plataformas e a distribuição.
+- [astrofilia](https://github.com/alunoadsnoite/astrofilia) — Aventura e sobrevivência espacial em 3D.
+- [PixelRicardo](https://github.com/alunoadsnoite/PixelRicardo) — Jogo Android de exploração e captura de criaturas.
+- [conecta-4](https://github.com/alunoadsnoite/conecta-4)
+- [GameCrapo](https://github.com/alunoadsnoite/GameCrapo)
+- [PedraPapelTesoura](https://github.com/alunoadsnoite/PedraPapelTesoura)
+- [JogoAdvinhacao](https://github.com/alunoadsnoite/JogoAdvinhacao) — 🔒 Privado
+- [JogoForca](https://github.com/alunoadsnoite/JogoForca) — 🔒 Privado
 
-## Backend e Linux
+### Infraestrutura, Linux e desenvolvimento web (11)
 
-| Projeto | O que explora |
-|---|---|
-| [Tasker](https://github.com/alunoadsnoite/tasker) | API HTTP, CLI e processamento concorrente em Go |
-| [Linux Monitoring Agent](https://github.com/alunoadsnoite/linux-monitoring-agent) | Métricas de CPU e memória por HTTP no Linux |
+- [linux-monitoring-agent](https://github.com/alunoadsnoite/linux-monitoring-agent)
+- [linux-metrics-api](https://github.com/alunoadsnoite/linux-metrics-api) — 🔒 Privado
+- [Daemon-Linux-de-monitoramento](https://github.com/alunoadsnoite/Daemon-Linux-de-monitoramento)
+- [docker-apache-html](https://github.com/alunoadsnoite/docker-apache-html)
+- [hello-flask-docker](https://github.com/alunoadsnoite/hello-flask-docker)
+- [hello_world_nodejs_docker](https://github.com/alunoadsnoite/hello_world_nodejs_docker)
+- [flask-postgres-k8s](https://github.com/alunoadsnoite/flask-postgres-k8s)
+- [k8s-task-manager](https://github.com/alunoadsnoite/k8s-task-manager)
+- [hello-aws-ecr-ec2](https://github.com/alunoadsnoite/hello-aws-ecr-ec2) — 🔒 Privado
+- [hello-devops-aws-terraform](https://github.com/alunoadsnoite/hello-devops-aws-terraform) — 🔒 Privado
+- [hello_django](https://github.com/alunoadsnoite/hello_django)
 
-## Tecnologias
+### Estudos, cursos e trabalhos acadêmicos (13)
 
-Kotlin · Jetpack Compose · Flutter · Dart · React Native · TypeScript · Go · SQLite · Git · Linux
+- [AtendimentoFast](https://github.com/alunoadsnoite/AtendimentoFast) — Trabalho da disciplina de testes e qualidade.
+- [sistema-de-atendimento](https://github.com/alunoadsnoite/sistema-de-atendimento) — Trabalho em grupo de qualidade e testes.
+- [Landing-page-de-Nutri-o-com-Chatbot](https://github.com/alunoadsnoite/Landing-page-de-Nutri-o-com-Chatbot) — Landing page com chatbot para a disciplina de Startup.
+- [Inter-UNIBRA](https://github.com/alunoadsnoite/Inter-UNIBRA)
+- [GerenciamentoNotasAlunos](https://github.com/alunoadsnoite/GerenciamentoNotasAlunos)
+- [alunoadsnoite-biblioteca-em-HTML](https://github.com/alunoadsnoite/alunoadsnoite-biblioteca-em-HTML)
+- [dio-curso-git-github](https://github.com/alunoadsnoite/dio-curso-git-github)
+- [trilha-python-dio](https://github.com/alunoadsnoite/trilha-python-dio)
+- [resumo-do-lab](https://github.com/alunoadsnoite/resumo-do-lab)
+- [desktop-tutorial](https://github.com/alunoadsnoite/desktop-tutorial) — 🔒 Privado
+- [primeiro-projeto-php](https://github.com/alunoadsnoite/primeiro-projeto-php) — 🔒 Privado
+- [Screen-Match](https://github.com/alunoadsnoite/Screen-Match) — 🔒 Privado
+- [IdeaProjects](https://github.com/alunoadsnoite/IdeaProjects) — 🔒 Privado
 
-## Colabore
+### Perfil e apresentação (3)
 
-Relatos de problemas, traduções e sugestões ajudam os projetos a evoluir. Abra uma issue no repositório correspondente, com uma descrição e passos para reproduzir. Para conversar sobre colaboração ou oportunidades profissionais: [valdenorsa@proton.me](mailto:valdenorsa@proton.me).
+- [alunoadsnoite](https://github.com/alunoadsnoite/alunoadsnoite) — README do perfil no GitHub.
+- [cv](https://github.com/alunoadsnoite/cv)
+- [valdenor](https://github.com/alunoadsnoite/valdenor) — Repositório vazio na consulta.
 
-## Apoie os projetos
+### Ferramentas, anotações e apoio (4)
 
-As doações são voluntárias e ajudam a manter o desenvolvimento dos aplicativos livres.
+- [tasker](https://github.com/alunoadsnoite/tasker) — Projeto feito em Go.
+- [jobbot](https://github.com/alunoadsnoite/jobbot) — 🔒 Privado
+- [notebook](https://github.com/alunoadsnoite/notebook)
+- [backup-apks](https://github.com/alunoadsnoite/backup-apks) — 🔒 Privado
 
-| Forma | Como contribuir |
-|---|---|
-| Pix | Copie a chave aleatória abaixo e use a opção Pix do seu banco |
-| GitHub Sponsors | [Apoiar pelo GitHub](https://github.com/sponsors/alunoadsnoite) |
+## Relações entre os projetos
 
-**Chave Pix:**
+- Família TEA: Autonomia, Kids e Descomplica têm propostas distintas; manter a identificação de cada app.
+- Bíblia IPM: a edição da igreja e a edição livre têm repositórios próprios.
+- NutriConcurso: o aplicativo depende da API nutriconcurso-bot; acompanhar os dois como partes do mesmo produto.
 
-```text
-81063e93-0c1b-4ddb-8a16-b9be68a75d4e
-```
+## Como manter esta lista
 
-Confira os dados do destinatário no aplicativo do banco antes de confirmar a transferência.
+- Incluir novos repositórios na categoria correspondente.
+- Atualizar os links quando um repositório for renomeado.
+- Registrar o estado de manutenção somente após confirmar a situação do projeto.
