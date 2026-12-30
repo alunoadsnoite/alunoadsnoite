@@ -8,17 +8,34 @@ Formado em Análise e Desenvolvimento de Sistemas pela UNIBRA e em Odontologia p
 
 Crio aplicativos Android para pessoas com transtorno do espectro autista (TEA), comunicação aumentativa e alternativa (CAA), organização pessoal e estudos para concursos públicos. Abaixo estão os projetos, com links diretos para o código-fonte e a documentação.
 
+## Projetos em destaque
+
+| Projeto | Para quem | Estado |
+|---|---|---|
+| [TEA Autonomia](https://github.com/alunoadsnoite/tea-mvp) | Adultos autistas: rotinas, regulação e cartão de crise | Publicado; acompanhe no [F-Droid](https://f-droid.org/packages/com.teamvp.app/) |
+| [TEA Fala](https://github.com/alunoadsnoite/tea-fala) | Comunicação aumentativa e alternativa (CAA) offline | [Em revisão para o F-Droid](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58948) |
+| [HiperFoco](https://github.com/alunoadsnoite/HiperFoco) | Organizar interesses especiais em universos e subtemas | [Em revisão para o F-Droid](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58949) |
+| [Prova Acessível](https://github.com/alunoadsnoite/prova-acessivel) | Concurseiros PcD e autistas: prazos, laudos e acomodações | Em desenvolvimento, offline e sem permissão de internet |
+| [INSSAprova](https://github.com/alunoadsnoite/INSSAprova) | Estudo para o concurso do INSS no formato Cebraspe | APK pelas [releases](https://github.com/alunoadsnoite/INSSAprova/releases); também no [site](https://inssaprovaweb.web.app) |
+| [OdontoLivreVal](https://github.com/alunoadsnoite/OdontoLivreVal) | Cirurgiões-dentistas: organização clínica offline | Em desenvolvimento e validação com dados fictícios |
+
+A maioria dos aplicativos funciona **offline, sem conta, sem anúncios e sem rastreamento**, com os dados guardados no próprio aparelho. Cada README informa licença, privacidade, instalação e o estado real de distribuição — inclusive quando um app ainda não chegou ao F-Droid.
+
 ## Catálogo de projetos
 
-Índice de 50 repositórios, organizado por finalidade, conforme o catálogo “Lista dos meus Projetos”. Atualizado em 10/11/2026. A estes 50 somam-se, em Aplicativos e serviços, INSSAprova e INSSAprovaWeb.
+Índice de 50 repositórios, organizado por finalidade, conforme o catálogo “Lista dos meus Projetos”. Atualizado em 30/12/2026. A estes 50 somam-se, em Aplicativos e serviços, INSSAprova e INSSAprovaWeb.
 
 Os links apontam para os repositórios originais. 🔒 Privado indica acesso restrito. A organização por tema não indica que o projeto esteja concluído ou em manutenção ativa. Consulte o README de cada projeto para conhecer o estágio de desenvolvimento, as plataformas e a distribuição.
 
-### Autonomia e acessibilidade (3)
+### Autonomia e acessibilidade (8)
 
 - [tea-mvp](https://github.com/alunoadsnoite/tea-mvp) — TEA Autonomia — aplicativo para adultos autistas.
 - [tea-mvp-childs](https://github.com/alunoadsnoite/tea-mvp-childs) — TEA Kids — aplicativo para crianças e adolescentes autistas.
-- [teadescomplica](https://github.com/alunoadsnoite/teadescomplica) — TEA Descomplica — preparação para situações cotidianas. 🔒 Privado
+- [teadescomplica-public](https://github.com/alunoadsnoite/teadescomplica-public) — TEA Descomplica — preparação para situações cotidianas.
+- [tea-fala](https://github.com/alunoadsnoite/tea-fala) — TEA Fala — quadro de comunicação aumentativa e alternativa offline.
+- [tea-sensorial](https://github.com/alunoadsnoite/tea-sensorial) — TEA Sensorial — diário sensorial e cartão de acomodações.
+- [tea-historias](https://github.com/alunoadsnoite/tea-historias) — TEA Histórias — histórias sociais ilustradas.
+- [prova-acessivel](https://github.com/alunoadsnoite/prova-acessivel) — Prova Acessível — prazos e acomodações para concurseiros PcD e autistas.
 
 ### Aplicativos e serviços (11)
 
@@ -31,7 +48,7 @@ Os links apontam para os repositórios originais. 🔒 Privado indica acesso res
 - [bibliaappipm](https://github.com/alunoadsnoite/bibliaappipm) — Bíblia IPM — edição para a igreja.
 - [nutriconcurso](https://github.com/alunoadsnoite/nutriconcurso) — App de estudos para concursos de Nutrição.
 - [nutriconcurso-bot](https://github.com/alunoadsnoite/nutriconcurso-bot) — API consumida pelo app NutriConcurso.
-- [INSSAprova](https://github.com/alunoadsnoite/INSSAprova) — Aplicativo Android para estudar para o concurso do INSS, responder questões e consultar gabaritos com explicações; 21.071 questões; APK 3.3.0-beta.4.
+- [INSSAprova](https://github.com/alunoadsnoite/INSSAprova) — Aplicativo Android para estudar para o concurso do INSS, responder questões e consultar gabaritos com explicações; APK 3.3.0-beta.6 pelas releases.
 - [INSSAprovaWeb](https://github.com/alunoadsnoite/INSSAprovaWeb) — Site do INSSAprova.
 
 O INSSAprova é um projeto independente, sem vínculo com o INSS ou com o Governo Federal. Consulte a [documentação do INSSAprova](https://github.com/alunoadsnoite/INSSAprova#readme) para compilação e distribuição.
