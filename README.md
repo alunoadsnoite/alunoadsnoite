@@ -22,6 +22,19 @@ Formado em Análise e Desenvolvimento de Sistemas (UNIBRA) e em Odontologia (UFP
 
 Cada README informa licença, privacidade, instalação e o estado real de distribuição, inclusive quando o app ainda não chegou ao F-Droid.
 
+## No F-Droid
+
+Publicados no catálogo oficial (situação conferida em 01/01/2027):
+
+- [TEA Autonomia](https://f-droid.org/packages/com.teamvp.app/): rotinas, previsibilidade e cartão de crise para adultos autistas.
+- [TEA Kids](https://f-droid.org/packages/com.teakids.app/): rotinas visuais, diário de emoções e atividades para acalmar.
+- [RevisaCiclo](https://f-droid.org/packages/br.com.revisaciclo/): revisão espaçada e organização de estudos, com backup exportável.
+- [Onde Guardei?](https://f-droid.org/packages/br.com.valdenor.ondeguardei/): cadastro e localização de objetos guardados em casa.
+- [Bíblia Livre IPM](https://f-droid.org/packages/br.com.valdenor.biblialivreipm/): Bíblia offline em português, edição independente.
+- [FocusFeed](https://f-droid.org/packages/io.github.alunoadsnoite.focusfeed/): Pomodoro offline com bloqueio de apps e recompensas.
+
+Com inclusão em revisão no F-Droid, ainda fora do catálogo: [TEA Histórias](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58945), [TEA Sensorial](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58946), [TEA Descomplica](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58944), [TEA Fala](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58948), [HiperFoco](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58949) e [OdontoLivreVal](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/56870).
+
 ## Stack
 
 - **Mobile:** Kotlin, Dart/Flutter, TypeScript/React Native (Expo), Java, Android SDK
