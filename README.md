@@ -1,121 +1,118 @@
 # Valdenor Tavares
 
-**Valdenor Tavares (alunoadsnoite) — desenvolvedor de aplicativos Android e ferramentas em Go.**
+**Desenvolvedor Android · Kotlin, Flutter, React Native (Expo) · Go · Python**
 
-Formado em Análise e Desenvolvimento de Sistemas pela UNIBRA e em Odontologia pela UFPE. Desenvolvo software livre com foco em acessibilidade, autonomia e soluções práticas para o dia a dia.
+Recife, PE · [valdenorsa@proton.me](mailto:valdenorsa@proton.me) · [Repositórios](https://github.com/alunoadsnoite?tab=repositories) · [Currículo](https://github.com/alunoadsnoite/cv)
 
-[Contato por e-mail](mailto:valdenorsa@proton.me) · [Meus repositórios](https://github.com/alunoadsnoite?tab=repositories)
+Desenvolvo aplicativos Android de código aberto para acessibilidade, autonomia e organização pessoal: comunicação alternativa, rotinas para pessoas autistas, estudos para concursos e ferramentas do dia a dia. A maioria funciona offline, sem conta, sem anúncios e sem rastreamento, e vários estão publicados ou em revisão no F-Droid.
 
-Crio aplicativos Android para pessoas com transtorno do espectro autista (TEA), comunicação aumentativa e alternativa (CAA), organização pessoal e estudos para concursos públicos. Abaixo estão os projetos, com links diretos para o código-fonte e a documentação.
+Formado em Análise e Desenvolvimento de Sistemas (UNIBRA) e em Odontologia (UFPE).
 
 ## Projetos em destaque
 
-| Projeto | Para quem | Estado |
-|---|---|---|
-| [TEA Autonomia](https://github.com/alunoadsnoite/tea-mvp) | Adultos autistas: rotinas, regulação e cartão de crise | Publicado; acompanhe no [F-Droid](https://f-droid.org/packages/com.teamvp.app/) |
-| [TEA Fala](https://github.com/alunoadsnoite/tea-fala) | Comunicação aumentativa e alternativa (CAA) offline | [Em revisão para o F-Droid](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58948) |
-| [HiperFoco](https://github.com/alunoadsnoite/HiperFoco) | Organizar interesses especiais em universos e subtemas | [Em revisão para o F-Droid](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58949) |
-| [Prova Acessível](https://github.com/alunoadsnoite/prova-acessivel) | Concurseiros PcD e autistas: prazos, laudos e acomodações | Em desenvolvimento, offline e sem permissão de internet |
-| [INSSAprova](https://github.com/alunoadsnoite/INSSAprova) | Estudo para o concurso do INSS no formato Cebraspe | APK pelas [releases](https://github.com/alunoadsnoite/INSSAprova/releases); também no [site](https://inssaprovaweb.web.app) |
-| [OdontoLivreVal](https://github.com/alunoadsnoite/OdontoLivreVal) | Cirurgiões-dentistas: organização clínica offline | Em desenvolvimento e validação com dados fictícios |
+| Projeto | O que faz | Stack | Onde encontrar |
+|---|---|---|---|
+| [**TEA Autonomia**](https://github.com/alunoadsnoite/tea-mvp) | Rotinas, previsibilidade e cartão de crise para adultos autistas | React Native (Expo, TypeScript) | [Publicado no F-Droid](https://f-droid.org/packages/com.teamvp.app/) |
+| [**TEA Fala**](https://github.com/alunoadsnoite/tea-fala) | Quadro de comunicação alternativa (CAA) offline para quem fala pouco ou não fala | Flutter (Dart) | [Em revisão no F-Droid](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58948) |
+| [**HiperFoco**](https://github.com/alunoadsnoite/HiperFoco) | Organiza interesses especiais em universos e subtemas | Kotlin | [Em revisão no F-Droid](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58949) |
+| [**RevisaCiclo**](https://github.com/alunoadsnoite/RevisaCiclo) | Revisão espaçada e organização de estudos, com backup exportável | Kotlin (GPL-3.0) | [Publicado no F-Droid](https://f-droid.org/packages/br.com.revisaciclo/) |
+| [**INSSAprova**](https://github.com/alunoadsnoite/INSSAprova) | Questões do concurso do INSS no formato Cebraspe, com gabarito comentado | Kotlin + web (TypeScript) | [APK nas releases](https://github.com/alunoadsnoite/INSSAprova/releases) · [site](https://inssaprovaweb.web.app) |
+| [**Prova Acessível**](https://github.com/alunoadsnoite/prova-acessivel) | Prazos, laudos e acomodações de concursos para pessoas PcD e autistas, offline e sem permissão de internet | Kotlin | Em desenvolvimento |
+| [**OdontoLivreVal**](https://github.com/alunoadsnoite/OdontoLivreVal) | Organização clínica offline para cirurgiões-dentistas | Kotlin | Em desenvolvimento, validado com dados fictícios |
 
-A maioria dos aplicativos funciona **offline, sem conta, sem anúncios e sem rastreamento**, com os dados guardados no próprio aparelho. Cada README informa licença, privacidade, instalação e o estado real de distribuição — inclusive quando um app ainda não chegou ao F-Droid.
+Cada README informa licença, privacidade, instalação e o estado real de distribuição, inclusive quando o app ainda não chegou ao F-Droid.
 
-## Catálogo de projetos
+## Stack
 
-Índice de 50 repositórios, organizado por finalidade, conforme o catálogo “Lista dos meus Projetos”. Atualizado em 30/12/2026. A estes 50 somam-se, em Aplicativos e serviços, INSSAprova e INSSAprovaWeb.
+- **Mobile:** Kotlin, Dart/Flutter, TypeScript/React Native (Expo), Java, Android SDK
+- **Backend e automação:** Go, Python (Flask, Django), Node.js, APIs REST
+- **Dados:** PostgreSQL, JSON e CSV para backup e interoperabilidade
+- **Infraestrutura:** Docker e Docker Compose, Kubernetes, AWS (ECR, EC2), Terraform, Linux (daemons e monitoramento)
+- **Qualidade e acessibilidade:** testes e lint em CI (GitHub Actions), TalkBack e leitor de tela, textos em quatro idiomas
 
-Os links apontam para os repositórios originais. 🔒 Privado indica acesso restrito. A organização por tema não indica que o projeto esteja concluído ou em manutenção ativa. Consulte o README de cada projeto para conhecer o estágio de desenvolvimento, as plataformas e a distribuição.
+## Aplicativos e ferramentas
 
-### Autonomia e acessibilidade (8)
+- **Família TEA** (propostas distintas, um app para cada necessidade):
+  - [tea-mvp-childs](https://github.com/alunoadsnoite/tea-mvp-childs): TEA Kids, para crianças e adolescentes autistas.
+  - [teadescomplica-public](https://github.com/alunoadsnoite/teadescomplica-public): TEA Descomplica, preparação para situações cotidianas.
+  - [tea-sensorial](https://github.com/alunoadsnoite/tea-sensorial): diário sensorial e cartão de acomodações.
+  - [tea-historias](https://github.com/alunoadsnoite/tea-historias): histórias sociais ilustradas.
+  - [tea-som-agora](https://github.com/alunoadsnoite/tea-som-agora): compara o ruído entre dois lugares no mesmo celular.
+- [FocusFeed](https://github.com/alunoadsnoite/FocusFeed): Pomodoro offline com bloqueio de apps e recompensas.
+- [onde-guardei](https://github.com/alunoadsnoite/onde-guardei): cadastro e localização de objetos guardados em casa.
+- [biblia-livre-ipm](https://github.com/alunoadsnoite/biblia-livre-ipm): Bíblia offline em português, edição independente.
+- [bibliaappipm](https://github.com/alunoadsnoite/bibliaappipm): Bíblia IPM, edição para a igreja.
+- [bibliaipm-web](https://github.com/alunoadsnoite/bibliaipm-web): versão web instalável (PWA), com os textos de domínio livre.
+- [nutriconcurso](https://github.com/alunoadsnoite/nutriconcurso) e [nutriconcurso-bot](https://github.com/alunoadsnoite/nutriconcurso-bot): app de estudos para concursos de Nutrição e a API que ele consome.
+- [INSSAprovaWeb](https://github.com/alunoadsnoite/INSSAprovaWeb): site do INSSAprova.
 
-- [tea-mvp](https://github.com/alunoadsnoite/tea-mvp) — TEA Autonomia — aplicativo para adultos autistas.
-- [tea-mvp-childs](https://github.com/alunoadsnoite/tea-mvp-childs) — TEA Kids — aplicativo para crianças e adolescentes autistas.
-- [teadescomplica-public](https://github.com/alunoadsnoite/teadescomplica-public) — TEA Descomplica — preparação para situações cotidianas.
-- [tea-fala](https://github.com/alunoadsnoite/tea-fala) — TEA Fala — quadro de comunicação aumentativa e alternativa offline.
-- [tea-sensorial](https://github.com/alunoadsnoite/tea-sensorial) — TEA Sensorial — diário sensorial e cartão de acomodações.
-- [tea-historias](https://github.com/alunoadsnoite/tea-historias) — TEA Histórias — histórias sociais ilustradas.
-- [prova-acessivel](https://github.com/alunoadsnoite/prova-acessivel) — Prova Acessível — prazos e acomodações para concurseiros PcD e autistas.
+## Infraestrutura, Linux e desenvolvimento web
 
-### Aplicativos e serviços (11)
+- [linux-monitoring-agent](https://github.com/alunoadsnoite/linux-monitoring-agent): agente de monitoramento de processador e memória em Go.
+- [Daemon-Linux-de-monitoramento](https://github.com/alunoadsnoite/Daemon-Linux-de-monitoramento): daemon de monitoramento em Go.
+- **linux-metrics-api**: API de métricas. 🔒 Privado
+- [flask-postgres-k8s](https://github.com/alunoadsnoite/flask-postgres-k8s): Flask com PostgreSQL em Kubernetes.
+- [k8s-task-manager](https://github.com/alunoadsnoite/k8s-task-manager): gerenciador de tarefas em Kubernetes.
+- **hello-aws-ecr-ec2**: imagem no ECR e deploy em EC2. 🔒 Privado
+- **hello-devops-aws-terraform**: infraestrutura como código com Terraform. 🔒 Privado
+- [docker-apache-html](https://github.com/alunoadsnoite/docker-apache-html), [hello-flask-docker](https://github.com/alunoadsnoite/hello-flask-docker), [hello_world_nodejs_docker](https://github.com/alunoadsnoite/hello_world_nodejs_docker), [hello_django](https://github.com/alunoadsnoite/hello_django): contêineres e serviços mínimos para estudo.
 
-- [FocusFeed](https://github.com/alunoadsnoite/FocusFeed) — Pomodoro offline com bloqueio de apps e recompensas.
-- [HiperFoco](https://github.com/alunoadsnoite/HiperFoco) — Organização de interesses especiais em universos e subtemas.
-- [onde-guardei](https://github.com/alunoadsnoite/onde-guardei) — Cadastro e localização de objetos guardados em casa.
-- [RevisaCiclo](https://github.com/alunoadsnoite/RevisaCiclo) — Revisão espaçada e organização de estudos.
-- [OdontoLivreVal](https://github.com/alunoadsnoite/OdontoLivreVal) — Aplicativo odontológico offline, em desenvolvimento.
-- [biblia-livre-ipm](https://github.com/alunoadsnoite/biblia-livre-ipm) — Bíblia Livre IPM — edição independente.
-- [bibliaappipm](https://github.com/alunoadsnoite/bibliaappipm) — Bíblia IPM — edição para a igreja.
-- [nutriconcurso](https://github.com/alunoadsnoite/nutriconcurso) — App de estudos para concursos de Nutrição.
-- [nutriconcurso-bot](https://github.com/alunoadsnoite/nutriconcurso-bot) — API consumida pelo app NutriConcurso.
-- [INSSAprova](https://github.com/alunoadsnoite/INSSAprova) — Aplicativo Android para estudar para o concurso do INSS, responder questões e consultar gabaritos com explicações; APK 3.3.0-beta.6 pelas releases.
-- [INSSAprovaWeb](https://github.com/alunoadsnoite/INSSAprovaWeb) — Site do INSSAprova.
+<details>
+<summary><strong>Jogos (7)</strong></summary>
 
-O INSSAprova é um projeto independente, sem vínculo com o INSS ou com o Governo Federal. Consulte a [documentação do INSSAprova](https://github.com/alunoadsnoite/INSSAprova#readme) para compilação e distribuição.
-
-O OdontoLivreVal está em desenvolvimento e validação com dados fictícios; não está declarado pronto para uso clínico.
-
-### Jogos (7)
-
-- [astrofilia](https://github.com/alunoadsnoite/astrofilia) — Aventura e sobrevivência espacial em 3D.
-- [PixelRicardo](https://github.com/alunoadsnoite/PixelRicardo) — Jogo Android de exploração e captura de criaturas.
-- [conecta-4](https://github.com/alunoadsnoite/conecta-4)
+- [astrofilia](https://github.com/alunoadsnoite/astrofilia): aventura e sobrevivência espacial em 3D (Godot).
+- [PixelRicardo](https://github.com/alunoadsnoite/PixelRicardo): exploração e captura de criaturas em Android (Kotlin).
+- [conecta-4](https://github.com/alunoadsnoite/conecta-4): jogo com IA, em Python.
 - [GameCrapo](https://github.com/alunoadsnoite/GameCrapo)
-- [PedraPapelTesoura](https://github.com/alunoadsnoite/PedraPapelTesoura)
-- [JogoAdvinhacao](https://github.com/alunoadsnoite/JogoAdvinhacao) — 🔒 Privado
-- [JogoForca](https://github.com/alunoadsnoite/JogoForca) — 🔒 Privado
+- [PedraPapelTesoura](https://github.com/alunoadsnoite/PedraPapelTesoura): em Java.
+- **JogoAdvinhacao** 🔒 Privado
+- **JogoForca** 🔒 Privado
 
-### Infraestrutura, Linux e desenvolvimento web (11)
+</details>
 
-- [linux-monitoring-agent](https://github.com/alunoadsnoite/linux-monitoring-agent)
-- [linux-metrics-api](https://github.com/alunoadsnoite/linux-metrics-api) — 🔒 Privado
-- [Daemon-Linux-de-monitoramento](https://github.com/alunoadsnoite/Daemon-Linux-de-monitoramento)
-- [docker-apache-html](https://github.com/alunoadsnoite/docker-apache-html)
-- [hello-flask-docker](https://github.com/alunoadsnoite/hello-flask-docker)
-- [hello_world_nodejs_docker](https://github.com/alunoadsnoite/hello_world_nodejs_docker)
-- [flask-postgres-k8s](https://github.com/alunoadsnoite/flask-postgres-k8s)
-- [k8s-task-manager](https://github.com/alunoadsnoite/k8s-task-manager)
-- [hello-aws-ecr-ec2](https://github.com/alunoadsnoite/hello-aws-ecr-ec2) — 🔒 Privado
-- [hello-devops-aws-terraform](https://github.com/alunoadsnoite/hello-devops-aws-terraform) — 🔒 Privado
-- [hello_django](https://github.com/alunoadsnoite/hello_django)
+<details>
+<summary><strong>Estudos, cursos e trabalhos acadêmicos (13)</strong></summary>
 
-### Estudos, cursos e trabalhos acadêmicos (13)
-
-- [AtendimentoFast](https://github.com/alunoadsnoite/AtendimentoFast) — Trabalho da disciplina de testes e qualidade.
-- [sistema-de-atendimento](https://github.com/alunoadsnoite/sistema-de-atendimento) — Trabalho em grupo de qualidade e testes.
-- [Landing-page-de-Nutri-o-com-Chatbot](https://github.com/alunoadsnoite/Landing-page-de-Nutri-o-com-Chatbot) — Landing page com chatbot para a disciplina de Startup.
-- [Inter-UNIBRA](https://github.com/alunoadsnoite/Inter-UNIBRA)
-- [GerenciamentoNotasAlunos](https://github.com/alunoadsnoite/GerenciamentoNotasAlunos)
+- [AtendimentoFast](https://github.com/alunoadsnoite/AtendimentoFast): trabalho da disciplina de testes e qualidade.
+- [sistema-de-atendimento](https://github.com/alunoadsnoite/sistema-de-atendimento): trabalho em grupo de qualidade e testes.
+- [Landing-page-de-Nutri-o-com-Chatbot](https://github.com/alunoadsnoite/Landing-page-de-Nutri-o-com-Chatbot): landing page com chatbot para a disciplina de Startup.
+- [Inter-UNIBRA](https://github.com/alunoadsnoite/Inter-UNIBRA): front-ends de um site de Nutrição.
+- [GerenciamentoNotasAlunos](https://github.com/alunoadsnoite/GerenciamentoNotasAlunos): em C++.
 - [alunoadsnoite-biblioteca-em-HTML](https://github.com/alunoadsnoite/alunoadsnoite-biblioteca-em-HTML)
-- [dio-curso-git-github](https://github.com/alunoadsnoite/dio-curso-git-github)
-- [trilha-python-dio](https://github.com/alunoadsnoite/trilha-python-dio)
-- [resumo-do-lab](https://github.com/alunoadsnoite/resumo-do-lab)
-- [desktop-tutorial](https://github.com/alunoadsnoite/desktop-tutorial) — 🔒 Privado
-- [primeiro-projeto-php](https://github.com/alunoadsnoite/primeiro-projeto-php) — 🔒 Privado
-- [Screen-Match](https://github.com/alunoadsnoite/Screen-Match) — 🔒 Privado
-- [IdeaProjects](https://github.com/alunoadsnoite/IdeaProjects) — 🔒 Privado
+- [dio-curso-git-github](https://github.com/alunoadsnoite/dio-curso-git-github) e [trilha-python-dio](https://github.com/alunoadsnoite/trilha-python-dio): cursos da DIO.
+- [resumo-do-lab](https://github.com/alunoadsnoite/resumo-do-lab): resumo das lições do lab da DIO.
+- **desktop-tutorial** 🔒 Privado
+- **primeiro-projeto-php** 🔒 Privado
+- **Screen-Match** 🔒 Privado
+- **IdeaProjects** 🔒 Privado
 
-### Perfil e apresentação (3)
+</details>
 
-- [alunoadsnoite](https://github.com/alunoadsnoite/alunoadsnoite) — README do perfil no GitHub.
-- [cv](https://github.com/alunoadsnoite/cv)
-- [valdenor](https://github.com/alunoadsnoite/valdenor) — Repositório vazio na consulta.
+<details>
+<summary><strong>Ferramentas, perfil e repositórios de apoio (7)</strong></summary>
 
-### Ferramentas, anotações e apoio (4)
-
-- [tasker](https://github.com/alunoadsnoite/tasker) — Projeto feito em Go.
-- [jobbot](https://github.com/alunoadsnoite/jobbot) — 🔒 Privado
+- [tasker](https://github.com/alunoadsnoite/tasker): API em Go.
 - [notebook](https://github.com/alunoadsnoite/notebook)
-- [backup-apks](https://github.com/alunoadsnoite/backup-apks) — 🔒 Privado
+- **jobbot** 🔒 Privado
+- **backup-apks** 🔒 Privado
+- [alunoadsnoite](https://github.com/alunoadsnoite/alunoadsnoite): README do perfil no GitHub.
+- [cv](https://github.com/alunoadsnoite/cv): template de currículo (referência W3C).
+- [valdenor](https://github.com/alunoadsnoite/valdenor): repositório vazio na consulta.
+
+</details>
 
 ## Relações entre os projetos
 
-- Família TEA: Autonomia, Kids e Descomplica têm propostas distintas; manter a identificação de cada app.
-- Bíblia IPM: a edição da igreja e a edição livre têm repositórios próprios.
-- NutriConcurso: o aplicativo depende da API nutriconcurso-bot; acompanhar os dois como partes do mesmo produto.
+- **Família TEA:** Autonomia, Kids e Descomplica têm propostas distintas e identificação própria.
+- **Bíblia IPM:** a edição da igreja e a edição livre têm repositórios separados.
+- **NutriConcurso:** o app depende da API nutriconcurso-bot, os dois são partes do mesmo produto.
+
+O INSSAprova é um projeto independente, sem vínculo com o INSS ou com o Governo Federal.
+
+Índice completo: 58 repositórios, 47 públicos, atualizado em 01/01/2027. 🔒 marca os privados: eles aparecem pelo nome, sem link, porque o repositório não abre para quem não tem acesso. A divisão por tema não indica que o projeto esteja concluído ou em manutenção ativa.
 
 ## Como manter esta lista
 
-- Incluir novos repositórios na categoria correspondente.
+- Incluir novos repositórios na categoria correspondente e conferir a contagem ao atualizar.
 - Atualizar os links quando um repositório for renomeado.
-- Registrar o estado de manutenção somente após confirmar a situação do projeto.
+- Registrar o estado de manutenção somente depois de confirmar a situação do projeto.
