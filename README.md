@@ -109,7 +109,7 @@ Cada README informa licença, privacidade, instalação e o estado real de distr
 
 O INSSAprova é um projeto independente, sem vínculo com o INSS ou com o Governo Federal.
 
-Índice completo: 58 repositórios, 47 públicos, atualizado em 01/01/2027. 🔒 marca os privados: eles aparecem pelo nome, sem link, porque o repositório não abre para quem não tem acesso. A divisão por tema não indica que o projeto esteja concluído ou em manutenção ativa.
+Índice atualizado em 01/01/2027: 47 repositórios públicos e 11 privados. 🔒 marca os privados: eles aparecem pelo nome, sem link, porque o repositório não abre para quem não tem acesso. Outros repositórios privados de trabalho em andamento não estão nesta lista. A divisão por tema não indica que o projeto esteja concluído ou em manutenção ativa.
 
 ## Como manter esta lista
 
